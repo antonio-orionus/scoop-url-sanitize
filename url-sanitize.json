@@ -1,5 +1,5 @@
 {
-  "version": "2.4.15",
+  "version": "2.4.17",
   "description": "Remove tracking parameters and unwrap tracking redirects from URLs.",
   "homepage": "https://github.com/antonio-orionus/url-sanitize",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/antonio-orionus/url-sanitize/releases/download/v2.4.15/url-sanitize-x86_64-pc-windows-msvc.zip",
-      "hash": "d65bd02e6c09fb77908f9d1df3d3270071bddb1506f0bdec8d92a3ef1ab2c17b"
+      "url": "https://github.com/antonio-orionus/url-sanitize/releases/download/v2.4.17/url-sanitize-x86_64-pc-windows-msvc.zip",
+      "hash": "449335c4cd11627a2897aaecfb5ebf3343012b3976a91256992d32795d07bcb6"
     }
   },
   "bin": "url-sanitize.exe",
